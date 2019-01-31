@@ -7,6 +7,8 @@ The users and developers can create flows of interoperability between the availa
 
 **How to deploy:**
 
+* Download
+
 Download the docker-compose.yml file available in Deployment/DT-AIOTES_docker/Service-Composition-NR
 
 * To guarantee the persistence of the information take this information into account:
